@@ -1,24 +1,100 @@
 @import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Varela+Round&display=swap');
 
 :root {
-    --background: #000000;
-    --stars     : #FFFFFF;
-    --headings: #FFFFFF
-    --bodyText : #E6E1D8;
-    --button : #E0E000;
-    --button-text : #991309;
-    --button-hover : #CF7F00;
-    --highlight: #FF5100;
-    --gargantua: #FDB515;
-    --panel : rgba(0,0,0,0.55)
-
+    --background: #05070D;
+    --stars: #F5F3EE;
+    --headings: #F5F3EE;
+    --bodyText: #B8BEC9;
+    --button: #E6E6E6;
+    --button-text: #05070D;
+    --button-hover: #FFFFFF;
+    --highlight: rgba(255, 255, 255, 0.35);
+    --gargantua: #F0B860;
+    --panel: rgba(255, 255, 255, 0.05);
+    --panel-border: rgba(255, 255, 255, 0.15);
 }
 *{
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 body{
+    gap: 17px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
     background-color: var(--background);
-    font-family: 'Lexend', 'sans-serif';
+    font-family: 'Lexend', sans-serif;
+    color: var(--bodyText);
+    line-height: 1.5;
+    
+}
+
+
+h1,h2{
+    font-family: 'Varela Round', 'Lexend', sans-serif;
+    color: var(--headings);
+    
+    text-shadow: 0 0 70px var(--highlight); 
+    
+    text-align: center;
+}
+
+a,button{
+    background-color: transparent;
+    color : var(--button);
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 12px;
+    border: 1.5px solid --button;
+    cursor: pointer;
+    transition: background-color 0.3s ease,color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+
+    
+
+}
+
+a:hover,button:hover{
+    background-color: var(--button);
+    color: var(--button-text);
+    box-shadow: 0 0 20px var(--highlight);
+    transform: scale(1.05);
+
+}
+
+.music-playerxD{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: var(--panel);
+    border: 1px solid var(--panel-border);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    z-index: 1000;
+    padding: 20px;
+    
+    
+}
+#next-btn{
+    transform: scale(-1)
+}
+.music-playerxD button{
+    padding: 8px;
+    border-radius: 50%;
+    border: 1px solid var(--button);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.music-playerxD p{
+    color: var(--bodyText);
+    font-size: 14px;
+    white-space: nowrap;
 }
