@@ -3,14 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Time Simulator</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <a href="main.html" id ="back-home">Home <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-house" viewBox="0 0 16 16">
+    <path d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L2 8.207V13.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V8.207l.646.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293zM13 7.207V13.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V7.207l5-5z"/>
+    </svg></a>
     <h1>Time on Miller's Planet</h1>
-    <h3>Near Gargantua, time slows down: 1 hour here = 7 years on Earth.</h3>
-    <label for="time-stayed">Enter the time you are going to stay at miller: </label>
-    <input type="number" id = "time-stayed name = "age" min ="1" max = "120" required>
+    <p>Near Gargantua, time slows down: 1 hour here = 7 years on Earth.</p>
+    <label for="time-stayed">Enter the time you are going to stay at Miller: </label>
+    <input type="number" id = "time-stayed" min ="1" max = "120" required>
+    <button id = "calculator">Calculate</button>
+    <div id = "answer"></div>
     
+    <div class = "music-playerxD">
+        <audio id ="player"  src= 'song1.mp3'></audio>
+        <p id = "song-title">Cornfield Chase</p>
+                <button id="play" aria-label="Play">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M10.804 8 5 4.633v6.734zm.792-.696a.802.802 0 0 1 0 1.392l-6.363 3.692C4.713 12.69 4 12.345 4 11.692V4.308c0-.653.713-.998 1.233-.696z"/>
+            </svg>
+        </button>
+        <button id="pause" aria-label="Pause">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M6 3.5a.5.5 0 0 1 .5.5v8a.5.5 0 0 1-1 0V4a.5.5 0 0 1 .5-.5m4 0a.5.5 0 0 1 .5.5v8a.5.5 0 0 1-1 0V4a.5.5 0 0 1 .5-.5"/>
+            </svg>
+        </button>
+        <button id="prev-btn" aria-label="Previous track">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 17.802 17.802" aria-hidden="true">
+                <path d="M15.363,0.042c-0.139-0.07-0.303-0.051-0.424,0.043L4.163,8.587C4.069,8.664,4.01,8.78,4.01,8.9c0,0.119,0.059,0.24,0.153,0.314l10.776,8.502c0.071,0.057,0.162,0.086,0.249,0.086l0.175-0.039c0.139-0.064,0.225-0.207,0.225-0.361V0.403C15.588,0.249,15.502,0.107,15.363,0.042z"/>
+                <path d="M5.188,0.033H2.53c-0.172,0-0.315,0.182-0.315,0.401V17.37c0,0.221,0.143,0.403,0.315,0.403h2.657c0.174,0,0.315-0.183,0.315-0.403V0.434C5.503,0.215,5.361,0.033,5.188,0.033z"/>
+            </svg>
+        </button>
+        <button id="next-btn" aria-label="Next track">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 17.802 17.802" aria-hidden="true">
+                <path d="M15.363,0.042c-0.139-0.07-0.303-0.051-0.424,0.043L4.163,8.587C4.069,8.664,4.01,8.78,4.01,8.9c0,0.119,0.059,0.24,0.153,0.314l10.776,8.502c0.071,0.057,0.162,0.086,0.249,0.086l0.175-0.039c0.139-0.064,0.225-0.207,0.225-0.361V0.403C15.588,0.249,15.502,0.107,15.363,0.042z"/>
+                <path d="M5.188,0.033H2.53c-0.172,0-0.315,0.182-0.315,0.401V17.37c0,0.221,0.143,0.403,0.315,0.403h2.657c0.174,0,0.315-0.183,0.315-0.403V0.434C5.503,0.215,5.361,0.033,5.188,0.033z"/>
+            </svg>
+        </button>
+    </div>
+    <script src="script.js"></script>
 </body>
 </html>
