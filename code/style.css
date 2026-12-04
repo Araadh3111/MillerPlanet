@@ -1,8 +1,24 @@
-#main-heading{
-    text-align: center;
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Varela+Round&display=swap');
+
+:root {
+    --background: #000000;
+    --stars     : #FFFFFF;
+    --headings: #FFFFFF
+    --bodyText : #E6E1D8;
+    --button : #E0E000;
+    --button-text : #991309;
+    --button-hover : #CF7F00;
+    --highlight: #FF5100;
+    --gargantua: #FDB515;
+    --panel : rgba(0,0,0,0.55)
 
 }
+*{
+    margin: 0;
+    padding: 0;
+}
 
-#second-heading{
-    text-align: center;
+body{
+    background-color: var(--background);
+    font-family: 'Lexend', 'sans-serif';
 }
